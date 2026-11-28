@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: mat-backend
+  datasource:
+    url: ${MAT_DB_URL:jdbc:mysql://localhost:3306/mat}
+    username: ${MAT_DB_USER:mat_app}
+    # No default on purpose: set MAT_DB_PASSWORD in the environment.
+    password: ${MAT_DB_PASSWORD}
+    hikari:
+      transaction-isolation: TRANSACTION_READ_COMMITTED
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+
+server:
+  port: 8080

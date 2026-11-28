@@ -22,3 +22,5 @@ frontend/blob-report/
 Thumbs.db
 *.tmp
 *.swp
+.claude/settings.local.json
+.localdb/
